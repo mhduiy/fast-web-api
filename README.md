@@ -1,5 +1,5 @@
 ## Bing Wallpaper
-- 时间: 20261208
-- 标题: A day of infamy
-- 版权: American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
-![](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+- 时间: 20261209
+- 标题: Dance of the Northern Lights
+- 版权: Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
+![](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
